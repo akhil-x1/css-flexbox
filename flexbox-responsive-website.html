@@ -22,6 +22,15 @@
       }
       nav a {
         color: white;
+        text-decoration: none;
+        padding: 14px 20px;
+        text-align: center;
+      }
+      .banner{
+        text-align: center;
+        background-color: yellow;
+        padding: 5px;
+
       }
       .container {
         display: flex;
@@ -48,23 +57,31 @@
       .height-60px {
         height: 60px;
       }
+      .footer{
+        text-align: center;
+        background-color: #ddd;
+        padding: 20px;
+      }
     </style>
   </head>
   <body>
+    <div class="banner">
+      <h4>Resize the browser window to see the responsive effect.</h4>
+    </div>
     <header>
       <h1>My Website</h1>
       <p>With a <b>flexible</b> layout.</p>
     </header>
     <nav>
-      <a href="">Link</a>
-      <a href="">Link</a>
-      <a href="">Link</a>
-      <a href="">Link</a>
+      <a href="#">Link</a>
+      <a href="#">Link</a>
+      <a href="#">Link</a>
+      <a href="#">Link</a>
     </nav>
     <div class="conatiner">
       <div class="side">
         <h2>About me</h2>
-        <h5>Photo of me</h5>
+        <h5>Photo of me:</h5>
         <div class="fakeimg height-200px">Image</div>
         <p>Some text about me in culpa qui officia deserunt mollit anim..</p>
         <h3>More text</h3>
@@ -99,6 +116,6 @@
         </p>
       </div>
     </div>
-    <footer>Footer</footer>
+    <footer class="footer">Footer</footer>
   </body>
 </html>
